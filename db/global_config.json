@@ -1,7 +1,7 @@
 {
   "ai_enabled": true,
   "ai_provider": "gemini",
-  "ai_model_name": "gemini-3.5-flash-lite",
+  "ai_model_name": "gemini-4-hydrogen",
   "ai_api_key_override": "",
   "ai_temperature": 0.2,
   "ai_max_tokens": 2560,
@@ -24,6 +24,6 @@
   "pomodoro_default_work_min": 25,
   "pomodoro_default_break_min": 5,
   "maintenance_mode": false,
-  "updated_at": "2026-11-13T03:38:48.880",
+  "updated_at": "2026-11-29T16:34:21.879",
   "updated_by": "jasierra"
 }
